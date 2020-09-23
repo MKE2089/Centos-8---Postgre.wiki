@@ -1,4 +1,7 @@
-## Käyttöjärjestelmän asennuksen jälkeen, Webmin- asennus.
+## Käyttöjärjestelmä: Centos-8
+
+
+## Käyttöjärjestelmän asennuksen jälkeen, Webmin- asennus. Tässä asennetaan root:ina, joten sudo-käysyä ei käytetä
 Luodaan nanolla repositorio-tiedosto, jonka sisältö on:
 
 ```
@@ -27,4 +30,4 @@ Asennetaan viimeisin Webmin:
 dnf install webmin
 ```
 
-Kytkedytään selaimella Webminiin osoitteella 192.168.196.142:10000
+Asennuksen mentyä lapi, kytkedytään selaimella Webminiin osoitteella 192.168.196.142:10000
