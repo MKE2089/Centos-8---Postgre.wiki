@@ -1,7 +1,7 @@
 ## Käyttöjärjestelmä: Centos-8
 
 
-## Käyttöjärjestelmän asennuksen jälkeen, Webmin- asennus. Tässä asennetaan root:ina, joten sudo-käysyä ei käytetä
+### Käyttöjärjestelmän asennuksen jälkeen, Webmin- asennus. Tässä asennetaan root:ina, joten sudo-käskyä ei käytetä
 Luodaan nanolla repositorio-tiedosto, jonka sisältö on:
 
 ```
