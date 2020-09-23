@@ -30,4 +30,4 @@ Asennetaan viimeisin Webmin:
 dnf install webmin
 ```
 
-Asennuksen mentyä lapi, kytkedytään selaimella Webminiin osoitteella 192.168.196.142:10000
+Asennuksen mentyä läpi, kytkedytään selaimella Webminiin osoitteessa 192.168.196.142:10000
